@@ -1,0 +1,34 @@
+COMPONENTE MEDICAMENTOS.
+export default function CardMedicamento({ medicamento }) {
+  return (
+    <div className="card">
+      <h3>{medicamento.nombre}</h3>
+      <p>{medicamento.descripcion}</p>
+      <p><strong>Precio:</strong> ${medicamento.precio}</p>
+    </div>
+  );
+}
+COMPONENTE FOOTER.
+export default function footer() {
+  return (
+    <footer className="footer">
+      <p>© 2025 Farmacias App </p>
+      <p> Autor Luis Bernal</p>
+    </footer>
+  );
+}
+COMPONENTE NAVBAR.
+import { Link } from "react-router-dom";
+
+export default function navbar() {
+  return (
+    <nav className="navbar">
+      <h2 className="brand">Farmacias App ¡ES UN GUSTO ATENDERLOS!</h2>
+      <ul className="nav-links">
+        <li><Link to="/">Inicio</Link></li>
+        <li><Link to="/medicamentos">Medicamentos</Link></li>
+        <li><Link to="/contacto">Contacto</Link></li>
+      </ul>
+    </nav>
+  );
+}
